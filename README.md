@@ -1,6 +1,5 @@
-================================================================================
-WATCH DOGS: LEGION — AUTOMATED SUPER-TOOL FOR TRANSLATORS (SK + CZ)
-================================================================================
+WATCH DOGS: LEGION — AUTOMATED -TOOL FOR TRANSLATORS (SK + CZ)
+
 
 USAGE IN 3 SIMPLE STEPS (all via a single file: 'Spustit_Super_Nastroj.bat'):
 
@@ -26,14 +25,14 @@ Spustit_Super_Nastroj.bat
 of a ready-to-share ZIP package—'WatchDogsLegion_SVK_Preklad.zip' (or the CZ equivalent)—
 containing one-click 'Instalovat_SVK.bat' and 'Odinstalovat_SVK.bat' files for players
 (end-users do not need Python or any additional tools!).
-================================================================================
 
 
 
 
-================================================================================
-WATCH DOGS: LEGION — AUTOMATICKÝ SUPER NÁSTROJ PRE PREKLADATEĽOV (SK + CZ)
-================================================================================
+
+
+WATCH DOGS: LEGION — AUTOMATICKÝ NÁSTROJ PRE PREKLADATEĽOV (SK + CZ)
+
 
 POUŽITIE V 3 JEDNODUCHÝCH KROKOCH (všetko cez jeden súbor 'Spustit_Super_Nastroj.bat'):
 
@@ -61,4 +60,3 @@ POUŽITIE V 3 JEDNODUCHÝCH KROKOCH (všetko cez jeden súbor 'Spustit_Super_Nas
        hotového ZIP balíka na zdieľanie 'WatchDogsLegion_SVK_Preklad.zip' (alebo CZ),
        v ktorom majú hráči 1-klikový 'Instalovat_SVK.bat' a 'Odinstalovat_SVK.bat'
        (koncoví hráči nepotrebujú Python ani žiadne nástroje!).
-================================================================================
