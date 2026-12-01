@@ -28,9 +28,6 @@ containing one-click 'Instalovat_SVK.bat' and 'Odinstalovat_SVK.bat' files for p
 
 
 
-
-
-
 WATCH DOGS: LEGION — AUTOMATICKÝ NÁSTROJ PRE PREKLADATEĽOV (SK + CZ)
 
 
